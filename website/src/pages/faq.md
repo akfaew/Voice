@@ -97,7 +97,7 @@ Yes, Voice fully supports Android Auto!
 
 Android Auto only shows apps installed from a trusted source such as
 [Google Play](https://play.google.com/store/apps/details?id=de.ph1b.audiobook). If you installed Voice from F-Droid, GitHub
-or IzzyDroid, follow [Google's steps to allow unknown sources](https://developer.android.com/training/cars/testing#unknown-sources)
+or IzzyOnDroid, follow [Google's steps to allow unknown sources](https://developer.android.com/training/cars/testing#unknown-sources)
 in Android Auto.
 
 Google Play is the only officially supported source for Android Auto. See [where to get Voice](/#download) for details.

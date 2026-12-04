@@ -108,10 +108,10 @@ The `release` environment requires these secrets:
 | `GH_SIGNING_KEY_PASSWORD`                   | GitHub release key password.                                    |
 | `FIREBASE_APP_DISTRIBUTION_SERVICE_ACCOUNT` | Firebase App Distribution service account JSON, base64 encoded. |
 
-### Releasing to F-Droid, IzzyDroid and GitHub
+### Releasing to F-Droid, IzzyOnDroid and GitHub
 
 The draft gets its git tag only when it's published. F-Droid builds every tag that matches `^[\d.]+-\d+$`, usually a few
-days later, and IzzyDroid picks up the FOSS APK from the published release. Neither has a staged rollout, so publish the
+days later, and IzzyOnDroid picks up the FOSS APK from the published release. Neither has a staged rollout, so publish the
 draft only once the Play rollout has reached 100%.
 
 A version that turns out broken on Play is never published. Keep its draft until the next release is published: the

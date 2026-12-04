@@ -58,7 +58,7 @@ private fun CachedDocumentFile.toFolderBook(author: String?): FolderBook {
         author = author,
         fileCount = audioFileCount(),
         partCount = parts.size,
-        // a single sub folder is often just bonus material
+        // a single subfolder is often just bonus material
         possibleBookCount = books.size.takeIf { it > 1 } ?: 0,
       ),
   )
