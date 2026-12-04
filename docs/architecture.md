@@ -38,11 +38,11 @@ When a contract has several implementations, it is split into an `:api` module p
 
 * Features depend **only on `:core` and `:navigation`**, never on other features.
 * `:core` modules depend on each other as needed, but never on features.
-* Only `:app` depends on implementation modules. Everything else depends on the `:api` module, tests may use
+* Only `:app` depends on implementation modules. Everything else depends on the `:api` module. Tests may use
   implementations.
 * `:app` wires everything together at runtime.
 
-The build fails when a module breaks these rules, see `plugins/src/main/kotlin/checkModuleDependencies.kt`.
+The build fails when a module breaks these rules. See `plugins/src/main/kotlin/checkModuleDependencies.kt`.
 
 This ensures **unidirectional dependency flow**:
 

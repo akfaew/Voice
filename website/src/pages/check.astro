@@ -112,7 +112,7 @@ const bugReport = 'https://github.com/PaulWoitaschek/Voice/issues/new?template=b
   <p>To convert any other book to M4B:</p>
   <pre><code>ffmpeg -i "book.mp3" -map 0:a -map "0:v?" -c:a aac -b:a 64k -c:v copy -disposition:v attached_pic "book.m4b"</code></pre>
   <p>
-    To keep the MP3 audio as it is, split the book into 10 minute files instead. Voice plays all files in a folder as
+    To keep the MP3 audio as it is, split the book into 10-minute files instead. Voice plays all files in a folder as
     one book, but the chapter names are lost. Make the folder <code>book</code> first:
   </p>
   <pre><code>ffmpeg -i "book.mp3" -map 0:a -c copy -f segment -segment_time 600 -reset_timestamps 1 "book/part %03d.mp3"</code></pre>

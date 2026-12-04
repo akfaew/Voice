@@ -59,7 +59,7 @@ Voice formats Kotlin with **ktfmt** in its Google style, through Spotless.
 
 - To check the formatting on every commit, turn on the pre-commit hook in `.githooks`. When the check fails, it formats
   the code and stops the commit, so you can stage the changes and commit again. Claude Code sessions turn it on for you.
-  Otherwise, run this once per clone, it covers all worktrees:
+  Otherwise, run this once per clone. The setting applies to all worktrees.
 
 ```sh
 git config core.hooksPath .githooks
@@ -184,7 +184,7 @@ Voice uses [calendar versioning (CalVer)](https://calver.org/).
   - `M`: release month (1–12)
   - `RELEASE`: counter for releases within the same month (starting at 1)
 - Tag format (used by CI): `YY.M.RELEASE-CODE`
-  - `CODE` is the Android versionCode, see below.
+  - `CODE` is the Android versionCode. See below.
 
 Examples:
 

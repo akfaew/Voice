@@ -34,11 +34,11 @@ Voice turns your own audiobook files into a calm, focused listening library. It 
 
 ## Learn more
 
-The [website](https://voice.woitaschek.de) shows what Voice can do, where to get it, and answers common questions in the [FAQ](https://voice.woitaschek.de/faq/).
+The [website](https://voice.woitaschek.de) shows what Voice can do and where to get it. The [FAQ](https://voice.woitaschek.de/faq/) answers common questions.
 
 ## Contributing
 
-Bug reports and feature requests are very welcome, see the [Contributing guide](CONTRIBUTING.md). Pull requests only on request.
+Bug reports and feature requests are very welcome. See the [Contributing guide](CONTRIBUTING.md). Pull requests only on request.
 
 To find your way around the code, start with [Development](docs/development.md) and [Architecture](docs/architecture.md).
 
